@@ -2,7 +2,7 @@
  
 # Python Rock paper Scissor Game ***
 
-import random 
+import random  
  
 choice = ["rock","paper","scissors"] 
 while True: 
