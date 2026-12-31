@@ -3,7 +3,7 @@ import random
 # Constants and Game Rules
 CHOICES = {
     "r": "rock",
-    "rock": "rock",
+    "rock": "rock", 
     "p": "paper",
     "paper": "paper",
     "s": "scissors",
