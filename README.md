@@ -7,7 +7,7 @@ CHOICES = {
     "p": "paper",
     "paper": "paper",
     "s": "scissors",
-    "scissors": "scissors",
+    "scissors": "scissors", 
 }
 
 WIN_RULES = {
